@@ -1,0 +1,47 @@
+{
+ "title": "LoRA merging NusaX -> NusaTranslation confirmatory test",
+ "created_utc": "2026-10-11T02:24:24.586466+00:00",
+ "dataset": "NusaTranslation sentiment (IndoNLP/nusa-writes), 11 target languages",
+ "targets": [
+  "abs",
+  "btk",
+  "bew",
+  "bhp",
+  "jav",
+  "mad",
+  "mak",
+  "min",
+  "mui",
+  "rej",
+  "sun"
+ ],
+ "donors": "NusaX adapters for ind, jav, sun, min, ban, ace, bjn, bug, mad, nij, bbc; English excluded; a donor of the same language as the target is excluded (jav, sun, min, mad; bbc for btk)",
+ "test_set": "first 1000 test sentences per language after shuffling with seed 0",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "unit": "target language; seeds averaged within target",
+ "core": "{ind, jav, sun} minus same-language donor",
+ "similarity": {
+  "char": "non-parallel char 2-4-gram TF-IDF centroid cosine, NusaX train text vs NusaTranslation train text",
+  "fam": "classification-path overlap, paths fixed in cell FAM_PATHS"
+ },
+ "top3_anchored": "ind + the 2 most similar non-ind donors",
+ "random3_anchored": "ind + 2 random non-ind donors, 10 draws averaged",
+ "test": "one-sided exact sign-flip permutation on per-target differences; Holm over C1-C9; alpha 0.05",
+ "hypotheses": {
+  "C1": "XLM-R: merge_core_ties > single_ind",
+  "C2": "IndoBERT: merge_core_ties > single_ind",
+  "C3": "XLM-R: joint_core > merge_core_ties",
+  "C4": "IndoBERT: joint_core > merge_core_ties",
+  "C5": "XLM-R: char top3 anchored (linear) > random3 anchored (linear)",
+  "C6": "IndoBERT: fam top3 anchored (linear) > random3 anchored (linear)",
+  "C7": "IndoBERT: merge_core_linear_rescaled > merge_core_linear",
+  "C8": "XLM-R: mean within-target Spearman(char(X,T), gain of ind+X linear) > 0",
+  "C9": "IndoBERT: mean within-target Spearman(fam(X,ind), gain of ind+X linear) < 0 (complementarity)"
+ },
+ "secondary": "E9-E13 on NusaX are secondary/sensitivity analyses and are reported without multiplicity correction",
+ "sha256": "73920d7fa95ab746e7b80c81ffac9a172e2cb6662d32238a852af8effcacaadd"
+}

@@ -1,0 +1,4 @@
+setting,median_ms,iqr_lo,iqr_hi,p95_ms,min_ms,max_ms,peak_mem_GB,gpu,batch_size,precision,n_sentences,warmup,reps
+"merge (linear, 3 adapters)",1.0501,1.0452,1.057,1.0632,1.036,1.0653,1.7039,Tesla T4,64,fp16 autocast,400,3,20
+"ensemble, shared backbone (3 adapters swapped)",3.2336,3.2106,3.2767,3.2935,3.1993,3.3041,1.7039,Tesla T4,64,fp16 autocast,400,3,20
+"ensemble, three full encoders",3.4153,3.3646,3.4292,3.4949,3.3451,3.5008,4.0517,Tesla T4,64,fp16 autocast,400,3,20

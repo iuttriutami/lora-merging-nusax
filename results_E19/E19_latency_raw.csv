@@ -1,0 +1,61 @@
+setting,rep,ms_per_sentence
+"merge (linear, 3 adapters)",0,1.03602
+"merge (linear, 3 adapters)",1,1.04519
+"merge (linear, 3 adapters)",2,1.03775
+"merge (linear, 3 adapters)",3,1.04487
+"merge (linear, 3 adapters)",4,1.0369
+"merge (linear, 3 adapters)",5,1.05623
+"merge (linear, 3 adapters)",6,1.06531
+"merge (linear, 3 adapters)",7,1.0631
+"merge (linear, 3 adapters)",8,1.06009
+"merge (linear, 3 adapters)",9,1.04506
+"merge (linear, 3 adapters)",10,1.05257
+"merge (linear, 3 adapters)",11,1.05064
+"merge (linear, 3 adapters)",12,1.0534
+"merge (linear, 3 adapters)",13,1.04964
+"merge (linear, 3 adapters)",14,1.04548
+"merge (linear, 3 adapters)",15,1.04802
+"merge (linear, 3 adapters)",16,1.0481
+"merge (linear, 3 adapters)",17,1.05981
+"merge (linear, 3 adapters)",18,1.05881
+"merge (linear, 3 adapters)",19,1.05644
+"ensemble, shared backbone (3 adapters swapped)",0,3.19928
+"ensemble, shared backbone (3 adapters swapped)",1,3.23414
+"ensemble, shared backbone (3 adapters swapped)",2,3.20626
+"ensemble, shared backbone (3 adapters swapped)",3,3.20866
+"ensemble, shared backbone (3 adapters swapped)",4,3.21213
+"ensemble, shared backbone (3 adapters swapped)",5,3.20525
+"ensemble, shared backbone (3 adapters swapped)",6,3.20361
+"ensemble, shared backbone (3 adapters swapped)",7,3.21717
+"ensemble, shared backbone (3 adapters swapped)",8,3.21127
+"ensemble, shared backbone (3 adapters swapped)",9,3.23315
+"ensemble, shared backbone (3 adapters swapped)",10,3.22762
+"ensemble, shared backbone (3 adapters swapped)",11,3.25602
+"ensemble, shared backbone (3 adapters swapped)",12,3.26418
+"ensemble, shared backbone (3 adapters swapped)",13,3.27262
+"ensemble, shared backbone (3 adapters swapped)",14,3.27579
+"ensemble, shared backbone (3 adapters swapped)",15,3.27925
+"ensemble, shared backbone (3 adapters swapped)",16,3.28929
+"ensemble, shared backbone (3 adapters swapped)",17,3.29296
+"ensemble, shared backbone (3 adapters swapped)",18,3.28929
+"ensemble, shared backbone (3 adapters swapped)",19,3.30407
+"ensemble, three full encoders",0,3.37393
+"ensemble, three full encoders",1,3.36649
+"ensemble, three full encoders",2,3.35892
+"ensemble, three full encoders",3,3.3468
+"ensemble, three full encoders",4,3.34514
+"ensemble, three full encoders",5,3.34642
+"ensemble, three full encoders",6,3.35465
+"ensemble, three full encoders",7,3.42321
+"ensemble, three full encoders",8,3.38292
+"ensemble, three full encoders",9,3.40884
+"ensemble, three full encoders",10,3.42173
+"ensemble, three full encoders",11,3.40532
+"ensemble, three full encoders",12,3.425
+"ensemble, three full encoders",13,3.42559
+"ensemble, three full encoders",14,3.44257
+"ensemble, three full encoders",15,3.42178
+"ensemble, three full encoders",16,3.43989
+"ensemble, three full encoders",17,3.45185
+"ensemble, three full encoders",18,3.49463
+"ensemble, three full encoders",19,3.50078

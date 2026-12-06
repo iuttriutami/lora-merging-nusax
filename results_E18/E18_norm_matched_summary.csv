@@ -1,0 +1,11 @@
+model,config,f1,norm_ratio
+indobenchmark_indobert-base-p1,TIES,0.6805,1.2557
+indobenchmark_indobert-base-p1,TIES@linear,0.6292,0.7183
+indobenchmark_indobert-base-p1,linear,0.6497,0.7183
+indobenchmark_indobert-base-p1,linear@TIES,0.6781,1.2557
+indobenchmark_indobert-base-p1,rescaled,0.6736,1.0
+xlm-roberta-base,TIES,0.7117,1.2433
+xlm-roberta-base,TIES@linear,0.6782,0.7067
+xlm-roberta-base,linear,0.7045,0.7067
+xlm-roberta-base,linear@TIES,0.6986,1.2433
+xlm-roberta-base,rescaled,0.7117,1.0

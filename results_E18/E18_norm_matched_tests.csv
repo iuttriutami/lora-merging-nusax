@@ -1,0 +1,13 @@
+model,comparison,delta_points,ci_lo,ci_hi,wins,p_two_sided
+xlm-roberta-base,linear@TIES - TIES,-1.3144,-2.727,0.2145,3/10,0.123
+xlm-roberta-base,TIES@linear - linear,-2.6366,-3.571,-1.8362,0/10,0.002
+xlm-roberta-base,TIES - linear,0.7222,0.0022,1.5218,8/10,0.0957
+xlm-roberta-base,linear@TIES - linear,-0.5923,-2.2889,1.5143,3/10,0.5762
+xlm-roberta-base,TIES - TIES@linear,3.3588,1.9486,4.8324,9/10,0.0039
+xlm-roberta-base,rescaled - TIES,-0.0013,-0.5034,0.5556,4/10,0.998
+indobenchmark_indobert-base-p1,linear@TIES - TIES,-0.2412,-0.6693,0.0882,4/10,0.3066
+indobenchmark_indobert-base-p1,TIES@linear - linear,-2.0568,-2.6315,-1.4548,0/10,0.002
+indobenchmark_indobert-base-p1,TIES - linear,3.0757,1.7068,4.3306,9/10,0.0039
+indobenchmark_indobert-base-p1,linear@TIES - linear,2.8345,1.3525,4.1981,9/10,0.0059
+indobenchmark_indobert-base-p1,TIES - TIES@linear,5.1325,3.7795,6.3809,10/10,0.002
+indobenchmark_indobert-base-p1,rescaled - TIES,-0.6895,-1.7003,0.3042,2/10,0.2246

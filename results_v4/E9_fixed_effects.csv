@@ -1,0 +1,17 @@
+model,method,predictor,beta_per_SD,ci_lo,ci_hi
+xlm-roberta-base,linear,char_par_XT,0.017,-0.0245,0.0592
+xlm-roberta-base,linear,fam_XT,0.0093,-0.0024,0.0235
+xlm-roberta-base,linear,fam_Xind,0.0114,0.0015,0.0184
+xlm-roberta-base,linear,f1_single_donor,0.0679,0.0284,0.1071
+xlm-roberta-base,ties,char_par_XT,0.0068,-0.0414,0.0522
+xlm-roberta-base,ties,fam_XT,0.01,-0.0046,0.0274
+xlm-roberta-base,ties,fam_Xind,0.0165,0.0039,0.027
+xlm-roberta-base,ties,f1_single_donor,0.0497,0.0039,0.0969
+indobenchmark_indobert-base-p1,linear,char_par_XT,-0.0048,-0.0113,0.0037
+indobenchmark_indobert-base-p1,linear,fam_XT,0.0036,-0.0019,0.0107
+indobenchmark_indobert-base-p1,linear,fam_Xind,0.0068,0.0044,0.01
+indobenchmark_indobert-base-p1,linear,f1_single_donor,0.0565,0.0492,0.0629
+indobenchmark_indobert-base-p1,ties,char_par_XT,-0.0176,-0.0237,-0.0102
+indobenchmark_indobert-base-p1,ties,fam_XT,0.0026,-0.0039,0.0091
+indobenchmark_indobert-base-p1,ties,fam_Xind,-0.0021,-0.0069,0.0023
+indobenchmark_indobert-base-p1,ties,f1_single_donor,0.0462,0.035,0.0572

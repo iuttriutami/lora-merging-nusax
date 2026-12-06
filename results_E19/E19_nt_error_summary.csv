@@ -1,0 +1,7 @@
+model,config,f1_binary_A1,f1_3class_void,share_pred_neutral,share_pred_neg_A1,acc_A1
+indobenchmark_indobert-base-p1,merge_core_linear,0.5219,0.3942,0.369,0.8782,0.6894
+indobenchmark_indobert-base-p1,merge_core_ties,0.547,0.4139,0.3622,0.7857,0.6609
+indobenchmark_indobert-base-p1,single_ind,0.5728,0.3985,0.4494,0.7822,0.6805
+xlm-roberta-base,merge_core_linear,0.5589,0.4053,0.5092,0.8649,0.7058
+xlm-roberta-base,merge_core_ties,0.5775,0.4343,0.4614,0.8283,0.7022
+xlm-roberta-base,single_ind,0.5655,0.3955,0.5069,0.862,0.7089
