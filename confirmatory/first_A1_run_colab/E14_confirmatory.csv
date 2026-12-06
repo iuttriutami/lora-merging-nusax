@@ -1,0 +1,10 @@
+id,model,test,stat,ci_lo,ci_hi,wins,p,p_holm,confirmed
+C1,xlm-roberta-base,merge_core_ties > single_ind,0.0122,0.0077,0.0175,11/11,0.0005,0.0044,True
+C2,indobenchmark_indobert-base-p1,merge_core_ties > single_ind,-0.0257,-0.0415,-0.0119,1/11,0.9976,1.0,False
+C3,xlm-roberta-base,joint_core > merge_core_ties,0.0094,0.003,0.0162,9/11,0.0122,0.0488,True
+C4,indobenchmark_indobert-base-p1,joint_core > merge_core_ties,0.0116,-0.0024,0.0282,8/11,0.104,0.312,False
+C5,xlm-roberta-base,char_top3_anc_linear > rand3_anc_linear,0.0313,0.0187,0.0419,10/11,0.002,0.0137,True
+C6,indobenchmark_indobert-base-p1,fam_top3_anc_linear > rand3_anc_linear,0.0246,0.0116,0.0385,8/11,0.0039,0.0234,True
+C7,indobenchmark_indobert-base-p1,merge_core_linear_rescaled > merge_core_linear,0.014,0.0063,0.0219,8/11,0.0068,0.0342,True
+C8,xlm-roberta-base,"mean rho(char_XT, gain) > 0",0.6158,0.3993,0.7851,10/11 positive,0.001,0.0078,True
+C9,indobenchmark_indobert-base-p1,"mean rho(fam_Xind, gain) < 0",0.279,0.1966,0.3614,11/11 positive,1.0,1.0,False

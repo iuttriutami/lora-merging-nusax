@@ -1,0 +1,92 @@
+[
+  {
+    "file": "S7_per_target_recomputed.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/S7_per_target_recomputed.csv",
+    "sha256": "c3a16031d6d405a14d1ccb2060766c4e5955df30784663cfd74c3ead74e8fe36"
+  },
+  {
+    "file": "Table2_S2_S4_canonical.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/Table2_S2_S4_canonical.csv",
+    "sha256": "c02d2b5108a98b92eca9454e2f1a3bb3716c4bd51aa2a77594e5b8a5a80cfe45"
+  },
+  {
+    "file": "S18_NusaX_LOTO.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/S18_NusaX_LOTO.csv",
+    "sha256": "ef79f482d0894eb4b1561091b63db6b3b73c3c5c22a54bfcd77efb94276a9bdb"
+  },
+  {
+    "file": "S20_equivalence.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/S20_equivalence.csv",
+    "sha256": "652aed30ac6f0a102fd271804ad331c1e03316a3f95bf3a0f07cdfb3261e4189"
+  },
+  {
+    "file": "Table7_recomputed.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/Table7_recomputed.csv",
+    "sha256": "2a6949a626c6a533e1394b08cb243deaa56ffdec7762f013f41d5d2ebf6eacbf"
+  },
+  {
+    "file": "S19_replication_LOTO.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/S19_replication_LOTO.csv",
+    "sha256": "a77d1e2428a1c87214960a8623aab7c809560f04e55adf2edc59e7a0d58ad940"
+  },
+  {
+    "file": "NusaX_per_target.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/NusaX_per_target.csv",
+    "sha256": "aaee979f4f252208b3b4c5582770a845ae2a91f2bbcd8cd034cfeb4ef9cbc0c8"
+  },
+  {
+    "file": "random_baselines_asymptotic.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/random_baselines_asymptotic.csv",
+    "sha256": "067467ea3d9f8d53a9c49d193e40f1c8fc2f76104693573e35a525998276baee"
+  },
+  {
+    "file": "scheduled_steps.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/scheduled_steps.csv",
+    "sha256": "62da942f0604c05fdbc2d85548114c16b632756d187c860d4178dd8c0e3e3aff"
+  },
+  {
+    "file": "audit_status.csv",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/audit_status.csv",
+    "sha256": "bf24d34944c18254e22b39b00b32687feafdd8d822769a29580a29783de3fa61"
+  },
+  {
+    "file": "provenance.json",
+    "archive": "CyS_FINAL_AUDIT (1).zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-audit-1/provenance.json",
+    "sha256": "b2fa651b0de37c29ac1e5be9d14debafc15762d67d3e8343ea4c73f11efd7e01"
+  },
+  {
+    "file": "E9_fixed_effects.csv",
+    "archive": "CyS_FINAL_FOLLOWUP.zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-followup/E9_fixed_effects.csv",
+    "sha256": "8909b4e0abbbc09a5727c2080789ffe880f980c942eb85e2e9a9478fbfc31e46"
+  },
+  {
+    "file": "E9_pairs_long.csv",
+    "archive": "CyS_FINAL_FOLLOWUP.zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-followup/E9_pairs_long.csv",
+    "sha256": "49a2136f8135ce211f1e51bd075fc7daf9ce0dcf807ee7445d8b9cee7e2e6f1d"
+  },
+  {
+    "file": "E9_pairs_recomputed.csv",
+    "archive": "CyS_FINAL_FOLLOWUP.zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-followup/E9_pairs_recomputed.csv",
+    "sha256": "a17548ee33bc4d5003f1b7aa583b943a02a191e76959b6abf85bf75799bf3f38"
+  },
+  {
+    "file": "glottolog_paths_5.3.csv",
+    "archive": "CyS_FINAL_FOLLOWUP.zip",
+    "source": "/kaggle/input/datasets/<owner>/cys-final-followup/glottolog_paths_5.3.csv",
+    "sha256": "f093ec942819354fbc9f6f1fa82bc690aab77d9665916a61c3b447324e0ed9f5"
+  }
+]

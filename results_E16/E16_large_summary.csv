@@ -1,0 +1,5 @@
+comparison,delta,ci_lo,ci_hi,wins,p_two_sided
+merge_core_linear - single_ind,0.0734,0.0455,0.1052,10/10,0.002
+merge_core_ties - single_ind,0.0389,0.0075,0.0773,6/10,0.0508
+merge_core_linear - joint_core,-0.0193,-0.0345,-0.005,2/10,0.0273
+merge_core_ties - joint_core,-0.0539,-0.0677,-0.0407,0/10,0.002

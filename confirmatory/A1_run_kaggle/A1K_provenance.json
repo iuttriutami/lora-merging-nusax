@@ -1,0 +1,27 @@
+{
+ "run": "A1 on Kaggle, original joint-core checkpoints, single GPU",
+ "joint_retrained": [],
+ "n_pt_files": 90,
+ "joint_core_sha256": {
+  "indobenchmark_indobert-base-p1_s42_joint_core__ind+jav.pt": "b0ce1b473fe4b68acbe3377d04c1876772b386213e5bd537de7b166fe4c38b97",
+  "indobenchmark_indobert-base-p1_s42_joint_core__ind+sun+jav.pt": "961a8f912f2d27ce598ee0d114c8a6babf52e051d4e190d25c642c892813a349",
+  "indobenchmark_indobert-base-p1_s42_joint_core__ind+sun.pt": "a7bf72c0e979f2b98ed1cfd7fc76ee9c6e528822edc9c9616a31c314ec8ad2f0",
+  "indobenchmark_indobert-base-p1_s43_joint_core__ind+jav.pt": "64cda6f9d342347ce0a7a216b902e018890bb0a825edd449ef57b2256d4c0b3d",
+  "indobenchmark_indobert-base-p1_s43_joint_core__ind+sun+jav.pt": "952b46365b38881a99da77e4a3eab64a59c99faee6adb42c88cb7d302bc7576a",
+  "indobenchmark_indobert-base-p1_s43_joint_core__ind+sun.pt": "650d45f6eb1fbe44ae5edc1b6ac775d30745a2bacc64c137696beee38be2ec85",
+  "indobenchmark_indobert-base-p1_s44_joint_core__ind+jav.pt": "b9446823ffa09c1f95ee71593daa9fd32b96899a579ddbe8c16febcb3d2844a8",
+  "indobenchmark_indobert-base-p1_s44_joint_core__ind+sun+jav.pt": "c2205b9385f2db4e8a0e7b4db581d242aecabb37381a92589031048152905d19",
+  "indobenchmark_indobert-base-p1_s44_joint_core__ind+sun.pt": "b534bf3eba9d3c1df9ab54d87745fe4e8a7d069ab7c49340cd544ac430cda7db",
+  "xlm-roberta-base_s42_joint_core__ind+jav.pt": "388e2d0fda2c0df21eb0546df2e8083751c7d61b3b781c7d4efe218b31039443",
+  "xlm-roberta-base_s42_joint_core__ind+sun+jav.pt": "fa80d78968044b396b10b789a7dc70715740ea9131b5d1e0bc215a8266a5a70f",
+  "xlm-roberta-base_s42_joint_core__ind+sun.pt": "94cf3cc903a2d230dbe4f868064d4d245dd0d007d2c851d9f35fecf6e3c0a048",
+  "xlm-roberta-base_s43_joint_core__ind+jav.pt": "25228276b18540a9d1ebb97020ccca25168e77916851dc4b29b33975b984b208",
+  "xlm-roberta-base_s43_joint_core__ind+sun+jav.pt": "9e52d7d498177e5cd4340a951c6a517338e01a4f353545b28b6aeac7678250b3",
+  "xlm-roberta-base_s43_joint_core__ind+sun.pt": "5cf031923bb7b98cede7c913e1e116951157868821283d6dd5a90cbdae053070",
+  "xlm-roberta-base_s44_joint_core__ind+jav.pt": "14453887e0701f26b58b120ecfa3c7ba8f34af287f56fb7a3615d337f79f38f7",
+  "xlm-roberta-base_s44_joint_core__ind+sun+jav.pt": "3ab927565e9d4d47d3ab2a599e222a6d6a49591201d99f535811d5b90b414186",
+  "xlm-roberta-base_s44_joint_core__ind+sun.pt": "268e5456aa7ac7e6f2bc883e6ba16d12ef106f47014fcdb07538f059b181db3c"
+ },
+ "in_language_included": true,
+ "started_utc": "2026-11-25T15:21:39.762740+00:00"
+}

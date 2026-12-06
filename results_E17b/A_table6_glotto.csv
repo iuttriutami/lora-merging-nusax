@@ -1,0 +1,29 @@
+model,analysis,predictor,value,ci_lo,ci_hi,n_pos,source
+xlm-roberta-base,within-target rho,f1_single_donor,0.633,0.322,0.87,9/10,dihitung ulang
+xlm-roberta-base,within-target rho,char_par_XT,0.793,0.733,0.847,10/10,dihitung ulang
+xlm-roberta-base,within-target rho,fam_XT,0.139,-0.043,0.322,7/10,dihitung ulang
+xlm-roberta-base,within-target rho,fam_XT_glotto,-0.063,-0.276,0.141,4/10,dihitung ulang
+xlm-roberta-base,within-target rho,fam_Xind,0.448,0.379,0.514,10/10,dihitung ulang
+xlm-roberta-base,within-target rho,fam_Xind_glotto,0.387,0.325,0.449,10/10,dihitung ulang
+xlm-roberta-base,FE original beta (points/SD),char_par_XT,1.71,-2.455,5.913,,dihitung ulang
+xlm-roberta-base,FE original beta (points/SD),fam_XT,0.929,-0.25,2.357,,dihitung ulang
+xlm-roberta-base,FE original beta (points/SD),fam_Xind,1.132,0.156,1.832,,dihitung ulang
+xlm-roberta-base,FE original beta (points/SD),f1_single_donor,6.784,2.841,10.669,,dihitung ulang
+xlm-roberta-base,FE glottolog beta (points/SD),char_par_XT,2.172,-1.759,6.558,,dihitung ulang
+xlm-roberta-base,FE glottolog beta (points/SD),fam_XT_glotto,0.795,-0.955,3.366,,dihitung ulang
+xlm-roberta-base,FE glottolog beta (points/SD),fam_Xind_glotto,0.893,0.243,2.287,,dihitung ulang
+xlm-roberta-base,FE glottolog beta (points/SD),f1_single_donor,6.682,2.361,10.448,,dihitung ulang
+indobenchmark_indobert-base-p1,within-target rho,f1_single_donor,0.8,0.71,0.88,10/10,dihitung ulang
+indobenchmark_indobert-base-p1,within-target rho,char_par_XT,0.145,-0.077,0.337,7/10,dihitung ulang
+indobenchmark_indobert-base-p1,within-target rho,fam_XT,0.314,0.1,0.496,7/10,dihitung ulang
+indobenchmark_indobert-base-p1,within-target rho,fam_XT_glotto,0.48,0.384,0.573,10/10,dihitung ulang
+indobenchmark_indobert-base-p1,within-target rho,fam_Xind,0.222,0.055,0.373,7/10,dihitung ulang
+indobenchmark_indobert-base-p1,within-target rho,fam_Xind_glotto,0.104,-0.115,0.307,7/10,dihitung ulang
+indobenchmark_indobert-base-p1,FE original beta (points/SD),char_par_XT,-0.474,-1.111,0.336,,dihitung ulang
+indobenchmark_indobert-base-p1,FE original beta (points/SD),fam_XT,0.361,-0.19,1.068,,dihitung ulang
+indobenchmark_indobert-base-p1,FE original beta (points/SD),fam_Xind,0.683,0.444,1.0,,dihitung ulang
+indobenchmark_indobert-base-p1,FE original beta (points/SD),f1_single_donor,5.645,4.916,6.291,,dihitung ulang
+indobenchmark_indobert-base-p1,FE glottolog beta (points/SD),char_par_XT,-0.556,-1.146,0.279,,dihitung ulang
+indobenchmark_indobert-base-p1,FE glottolog beta (points/SD),fam_XT_glotto,0.445,-0.162,1.433,,dihitung ulang
+indobenchmark_indobert-base-p1,FE glottolog beta (points/SD),fam_Xind_glotto,0.907,0.592,1.41,,dihitung ulang
+indobenchmark_indobert-base-p1,FE glottolog beta (points/SD),f1_single_donor,5.746,5.035,6.396,,dihitung ulang

@@ -1,0 +1,23 @@
+{
+ "joint_retrained": [
+  "adapters_joint/xlm-roberta-base_s42_joint_core__ind+sun+jav.pt",
+  "adapters_joint/xlm-roberta-base_s42_joint_core__ind+sun.pt",
+  "adapters_joint/xlm-roberta-base_s42_joint_core__ind+jav.pt",
+  "adapters_joint/xlm-roberta-base_s43_joint_core__ind+sun+jav.pt",
+  "adapters_joint/xlm-roberta-base_s43_joint_core__ind+sun.pt",
+  "adapters_joint/xlm-roberta-base_s43_joint_core__ind+jav.pt",
+  "adapters_joint/xlm-roberta-base_s44_joint_core__ind+sun+jav.pt",
+  "adapters_joint/xlm-roberta-base_s44_joint_core__ind+sun.pt",
+  "adapters_joint/xlm-roberta-base_s44_joint_core__ind+jav.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s42_joint_core__ind+sun+jav.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s42_joint_core__ind+sun.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s42_joint_core__ind+jav.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s43_joint_core__ind+sun+jav.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s43_joint_core__ind+sun.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s43_joint_core__ind+jav.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s44_joint_core__ind+sun+jav.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s44_joint_core__ind+sun.pt",
+  "adapters_joint/indobenchmark_indobert-base-p1_s44_joint_core__ind+jav.pt"
+ ],
+ "n_pt_files": 72
+}

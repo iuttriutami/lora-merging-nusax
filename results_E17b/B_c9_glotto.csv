@@ -1,0 +1,5 @@
+model,predictor,mean_rho,ci_lo,ci_hi,n_pos,p_one_sided,alternative,source
+indobenchmark_indobert-base-p1,fam_Xind,0.279,0.1966,0.3614,11/11,1.0,less,dihitung ulang
+indobenchmark_indobert-base-p1,fam_Xind_glotto,0.4366,0.3576,0.5095,11/11,1.0,less,dihitung ulang
+indobenchmark_indobert-base-p1,fam_XT,-0.0221,-0.2416,0.1862,6/11,0.5801,greater,dihitung ulang
+indobenchmark_indobert-base-p1,fam_XT_glotto,0.0518,-0.165,0.2668,5/11,0.3286,greater,dihitung ulang

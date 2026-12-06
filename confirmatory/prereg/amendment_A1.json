@@ -1,0 +1,9 @@
+{
+ "amendment": "A1",
+ "date_utc": "2026-10-11",
+ "refers_to_sha256": "e384f835454a0461108144a708398831de9def00138b5081bade66cdd4da31a9",
+ "reason": "NusaTranslation sentiment has two labels (negative, positive) while NusaX adapters output three classes. The first E14 run computed three-class macro-F1, which counts every neutral prediction as an error and gives the absent neutral class an F1 of zero. That run is void.",
+ "change": "For NusaTranslation targets only: predict the larger of P(negative) and P(positive), ignoring P(neutral), and compute macro-F1 over the two classes {negative, positive}. Ensembles average probabilities before this step. In-language adapters are evaluated the same way.",
+ "unchanged": "Hypotheses C1-C9, targets, donors, test set, seeds, similarity measures, k, merge methods, tests and Holm correction.",
+ "decided_before_seeing_corrected_results": true
+}

@@ -1,0 +1,13 @@
+enc,id,scheme,lo90,hi90,equiv_0.01,equiv_0.02,equiv_0.03
+XLM-R,P3,per_target,-0.0429,-0.0065,False,False,False
+XLM-R,P3,cross_target,-0.0457,-0.0028,False,False,False
+XLM-R,P4,per_target,-0.0303,-0.0028,False,False,False
+XLM-R,P4,cross_target,-0.0328,-0.0008,False,False,False
+XLM-R,P7,per_target,-0.029,-0.0011,False,False,True
+XLM-R,P7,cross_target,-0.0315,0.0019,False,False,False
+IndoBERT,P3,per_target,-0.093,-0.0261,False,False,False
+IndoBERT,P3,cross_target,-0.0948,-0.0235,False,False,False
+IndoBERT,P4,per_target,-0.0541,-0.0004,False,False,False
+IndoBERT,P4,cross_target,-0.0562,0.0022,False,False,False
+IndoBERT,P7,per_target,-0.0843,-0.0401,False,False,False
+IndoBERT,P7,cross_target,-0.0875,-0.0366,False,False,False

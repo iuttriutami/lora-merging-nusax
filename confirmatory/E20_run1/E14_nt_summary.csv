@@ -1,0 +1,15 @@
+scenario,indobenchmark_indobert-base-p1,xlm-roberta-base
+char_top3_anc_linear,0.53,0.556
+char_top3_anc_ties,0.561,0.583
+ens_all,0.471,0.507
+ens_core,0.505,0.54
+fam_top3_anc_linear,0.526,0.55
+fam_top3_anc_ties,0.549,0.577
+joint_core,0.559,0.587
+merge_core_linear,0.522,0.559
+merge_core_linear_rescaled,0.536,0.578
+merge_core_ties,0.547,0.578
+rand3_anc_linear,0.501,0.524
+rand3_anc_ties,0.536,0.551
+single_ind,0.573,0.565
+single_oracle_test,0.579,0.577
